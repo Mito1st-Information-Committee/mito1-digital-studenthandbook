@@ -1,23 +1,23 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T15:10:28+09:00",
-  "updatedAtLabel": "2026年12月16日 15:10更新",
+  "updatedAt": "2026-12-16T19:20:25+09:00",
+  "updatedAtLabel": "2026年12月16日 19:20更新",
   "images": [
     {
       "file": "slot-0.jpg",
-      "hash": "09c89bc08f8f568e6dc9dae653ef370703d66eff256237cec4a8ee900c39679e",
-      "bytes": 80506,
-      "width": 444,
-      "height": 333,
-      "vhash": "e7fd85f8b00f0f91"
+      "hash": "7800c4e40ffd0fe817403ecdd2fbaa9349ab7ad396b5620f6efdbd7e1f5a8724",
+      "bytes": 96805,
+      "width": 504,
+      "height": 378,
+      "vhash": "ec5b5d28a958da3f"
     },
     {
       "file": "slot-1.png",
-      "hash": "07034fe6eef6f02468d92a433992534dfd4be708932cb4c96171887dedc6ff09",
-      "bytes": 56560,
-      "width": 517,
-      "height": 333,
-      "vhash": "421e5a96cc19e5d4"
+      "hash": "05b5948e3689b8ecf8df525e1faf8aaddcfc9046287517ed10fbd0e219655af9",
+      "bytes": 255449,
+      "width": 570,
+      "height": 791,
+      "vhash": "e706e12b8b60c298"
     }
   ]
 }
