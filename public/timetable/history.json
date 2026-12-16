@@ -1,8 +1,8 @@
 [
   {
     "date": "2026-12-16",
-    "updatedAt": "2026-12-16T15:00:36+09:00",
-    "updatedAtLabel": "2026年12月16日 15:00更新",
+    "updatedAt": "2026-12-16T15:10:28+09:00",
+    "updatedAtLabel": "2026年12月16日 15:10更新",
     "dir": "history/2026-12-16",
     "images": [
       {
@@ -12,6 +12,14 @@
         "width": 444,
         "height": 333,
         "vhash": "e7fd85f8b00f0f91"
+      },
+      {
+        "file": "slot-1.png",
+        "hash": "07034fe6eef6f02468d92a433992534dfd4be708932cb4c96171887dedc6ff09",
+        "bytes": 56560,
+        "width": 517,
+        "height": 333,
+        "vhash": "421e5a96cc19e5d4"
       }
     ]
   },
