@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:00:33+09:00",
+    "updatedAtLabel": "2026年12月22日 8:00更新",
+    "dir": "history/2026-12-22",
+    "images": [
+      {
+        "file": "slot-0.jpg",
+        "hash": "8ef608d9a7488dcb64cfcac6e097169aa1593c5ddd962092f43a3113c706b325",
+        "bytes": 109734,
+        "width": 504,
+        "height": 378,
+        "vhash": "0026f6dfd66d3ba3"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "updatedAt": "2026-12-21T13:50:34+09:00",
     "updatedAtLabel": "2026年12月21日 13:50更新",
@@ -108,22 +124,6 @@
         "width": 444,
         "height": 333,
         "vhash": "c6017ccbb601a4db"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "updatedAt": "2026-12-12T12:00:40+09:00",
-    "updatedAtLabel": "2026年12月12日 12:00更新",
-    "dir": "history/2026-12-12",
-    "images": [
-      {
-        "file": "slot-0.jpg",
-        "hash": "a4fa1901ad8aaee7a853e75cfdfb6b3415c62b3516b52bb8aa22e9c8e5a82826",
-        "bytes": 89687,
-        "width": 444,
-        "height": 333,
-        "vhash": "6a099b4cba379fea"
       }
     ]
   }
