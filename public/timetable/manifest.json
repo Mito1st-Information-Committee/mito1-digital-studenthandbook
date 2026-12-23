@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T14:10:56+09:00",
-  "updatedAtLabel": "2026年12月22日 14:10更新",
+  "updatedAt": "2026-12-23T13:40:30+09:00",
+  "updatedAtLabel": "2026年12月23日 13:40更新",
   "images": [
     {
       "file": "slot-0.jpg",
-      "hash": "4e393fee2109e359be73de46c3c056291423da14a6a5163408328144668459b0",
-      "bytes": 116852,
+      "hash": "0e48e07e189519b7fc47dbb657fbf07d34e07e8bf88bc5fd0c946d602b2fcbff",
+      "bytes": 121764,
       "width": 516,
       "height": 387,
-      "vhash": "1e864a9ae8c6e4e5"
+      "vhash": "dfa3e99a23879d64"
     }
   ]
 }
